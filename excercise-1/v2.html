@@ -6,7 +6,7 @@
 	<title>JavaScript Excercise 1</title>
 </head>
 <body>
-	<h1>JavaScript Excercise 1</h1>
+	<h1>JavaScript Excercise 2</h1>
 	ชื่อ: <input type="text" id="userName" placeholder="กรอกชื่อที่นี่จ๋า">
 
 	<button 
@@ -31,11 +31,15 @@
 			//เรียกข้อมูลที่กรอกในช่องจาก id ชื่อว่า userName
 		let userName = document.getElementById('userName').value
 		// นำ userName แสดงผลที่ id ชื่อว่า statusText
-		document.getElementById('statusText')
-			textContent = userName+'เปิดไฟ'
+		document.getElementById('statusText').textContent = userName+'เปิดไฟ'
+		}
 
 		function turnOff() {
 			document.getElementById('myImg').src='img/pic_bulboff.gif'
+			let userName = document.getElementById('userName').value
+		// นำ userName แสดงผลที่ id ชื่อว่า statusText
+		document.getElementById('statusText').textContent = userName+'ปิดไฟ'
+		}
 	</script>
 
 </body>
